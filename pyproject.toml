@@ -1,0 +1,15 @@
+[build-system]
+requires = ["setuptools>=68.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "uoft-act247-life-contingencies-helper"
+version = "1.0.0"
+description = "UofT ACT247 / ACT348 Life Contingencies helper: survival models, UDD/CF fractional ages, commutation tables, net premium reserves (prospective & Thiele), and joint-life valuation."
+readme = "README.md"
+license = {text = "MIT"}
+authors = [{name = "Kai Teng", email = "632125398@qq.com"}]
+requires-python = ">=3.10"
+
+[tool.setuptools.packages.find]
+where = ["src"]
