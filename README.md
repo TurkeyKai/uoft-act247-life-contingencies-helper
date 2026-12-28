@@ -7,6 +7,8 @@
 > **Beginner-Friendly Guide (English + 中文详解)**  
 > Built for students starting **University of Toronto ACT247 / ACT348 (Life Contingencies)** and **SOA FAM-L / ALTAM**.  
 > 专为刚入门多伦多大学 **ACT247 / ACT348（寿险精算 / 生命或有事件）** 的同学打造的零基础分步讲解与代码验算工具。
+>
+> 📖 **Full Step-by-Step Worked Examples & Exam Walkthrough | 完整手把手分步解题手册**: [docs/STEP_BY_STEP_GUIDE.md](docs/STEP_BY_STEP_GUIDE.md)
 
 ---
 
